@@ -1,0 +1,52 @@
+- !<AssetImportMetadata/38b1066f-8ffc-4aa3-bbd2-6ba1e143f463>
+  ImportedAssetIds:
+    JavaScriptAsset: !<reference> 29f1687f-1ab4-41d9-b4b7-68d392546fd4
+  ImporterName: JavaScriptAssetImporter
+  PrimaryAsset: !<reference> 29f1687f-1ab4-41d9-b4b7-68d392546fd4
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    JavaScriptAsset: !<own> d728d27f-4686-4dba-916b-ccf67f28e39f
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<ScriptAssetData/d728d27f-4686-4dba-916b-ccf67f28e39f>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  ComponentUid: 965c58bc-5e10-4618-9c91-4933ea84d10d
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    balanceText: false
+    betButton: false
+    cashoutButton: false
+    leaderboard: false
+    multiplierText: false
+    rocketObject: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - rocketObject: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      multiplierText: !<reference.Text> 00000000-0000-0000-0000-000000000000
+      balanceText: !<reference.Text> 00000000-0000-0000-0000-000000000000
+      betButton: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      cashoutButton: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      leaderboard: !<reference.ScriptComponent> 00000000-0000-0000-0000-000000000000
+  ScriptTypes:
+    -
+      {}

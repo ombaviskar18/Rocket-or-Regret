@@ -1,0 +1,48 @@
+- !<AssetImportMetadata/c5f5c90c-ecf5-46bc-975e-512a73c64d17>
+  ImportedAssetIds:
+    JavaScriptAsset: !<reference> cffdc83f-12c0-49c0-9580-f8ea28ca297f
+  ImporterName: JavaScriptAssetImporter
+  PrimaryAsset: !<reference> cffdc83f-12c0-49c0-9580-f8ea28ca297f
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    JavaScriptAsset: !<own> 5b36e799-8a8f-41f7-9ba7-fff52b3aa1d0
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<ScriptAssetData/5b36e799-8a8f-41f7-9ba7-fff52b3aa1d0>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  ComponentUid: f1ef114a-28d6-4464-bbf3-67f000105c15
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    flySpeed: false
+    gravity: false
+    multiplierText: false
+    rocketObject: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - rocketObject: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      multiplierText: !<reference.Text> 00000000-0000-0000-0000-000000000000
+      flySpeed: !<float> 20.000000
+      gravity: !<float> 15.000000
+  ScriptTypes:
+    -
+      {}

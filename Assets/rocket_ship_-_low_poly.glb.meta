@@ -1,0 +1,372 @@
+- !<AssetImportMetadata/74ac220e-168b-499e-9818-9f98bc4d5fae>
+  ImportedAssetIds:
+    .hidden/Material_27: !<reference> a3d68cf2-8dbc-4d4e-9615-07549697ce72
+    265d71e6c1662249: !<reference> 4e16946c-6e9c-4b7c-b837-19ecc0ef0f17
+    440e7c22d450bea8: !<reference> 0b22d7d7-e26a-4877-b3c1-436701e50a6d
+    44276fb7d13e68ba: !<reference> 07e15d12-32a3-4142-b80d-e884f1e8740c
+    444eb28111537574: !<reference> 11ffbe40-a9ac-457d-98b8-15754bf0096f
+    5c40c2ca50430b60: !<reference> bce70b6e-e688-46a5-8808-a5b429fe67bf
+    6219d73ae8e2a78e: !<reference> 1b1de2b4-a67b-4cb6-971d-08043a708b95
+    624f6792bd6e379e: !<reference> 3d597792-c9ba-4bff-a15e-dcf5666def20
+    73068d32c7715a97: !<reference> 58c6399b-fec2-457f-a58f-618e63c5f3e2
+    7a0dd5cd69df73fa: !<reference> f7ff9f39-d821-49b6-aed0-b838df6f1ae6
+    830075f32fdbf381: !<reference> 07c80dc1-d182-4e4e-be5f-de998d916649
+    83437620bbb97154: !<reference> 25c654c0-877f-4e40-9b43-ebf3a8a4dea2
+    85f910b7ec3aa801: !<reference> dbebd8d3-766a-4d50-b1be-8f6b8f82b100
+    98bf7ecfd784f28a: !<reference> 2ba84216-3b43-4691-aec8-b6ebe931fac5
+    9b79de002ebfbd91: !<reference> 3276eea8-4107-4b8a-894a-1dc72fabfc1c
+    Materials/Material_27: !<reference> 0a2380d3-3255-450d-a280-043b9b10ce33
+    Materials/Material_27|Material_27|GraphPassInfo: !<reference> bf31a15b-ac2a-42fe-94cd-e19770417cd1
+    Materials/Material_28: !<reference> 4ff8074d-f5f9-40ff-bcea-824af0ba6e4c
+    Materials/Material_28|Material_28|GraphPassInfo: !<reference> fee9c060-2159-44be-96c0-e9e073b962aa
+    Materials/Material_29: !<reference> 63388169-aa76-4435-98e6-51d2791585f0
+    Materials/Material_29|Material_29|GraphPassInfo: !<reference> 123ed6a0-7a1e-452e-9d6f-ab88a3b3299d
+    Materials/Material_30: !<reference> eb78bfe2-6b4b-4f86-9e15-b5d1ec99c2d7
+    Materials/Material_30|Material_30|GraphPassInfo: !<reference> 6323f7cf-5e0c-4843-8981-210537ddf854
+    Materials/Material_42: !<reference> c04c7cc5-2aa9-4540-b8ae-f5c1b2cca2d4
+    Materials/Material_42|Material_42|GraphPassInfo: !<reference> 48ea1480-4e46-4b2e-b07d-41b9e6a7f7e4
+    "Meshes/Rocket Ship 01_Material #27_0": !<reference> 687b9d67-0443-4142-8b8e-09737b7af243
+    "Meshes/Rocket Ship 01_Material #28_0": !<reference> 4568a3f2-092d-40cf-abe8-6bebf2cdf55b
+    "Meshes/Rocket Ship 01_Material #29_0": !<reference> 90b65685-ddc5-4b05-961f-08d05e022916
+    "Meshes/Rocket Ship 01_Material #30_0": !<reference> ce9fec74-96bc-4076-aa77-54113ced28b4
+    "Meshes/Rocket Ship 01_Material #42_0": !<reference> 25fe53cf-9ed8-4367-8cb9-c77f80c588ef
+    Scene: !<reference> 0ca809c9-a6cb-4f67-ba97-511503131628
+    a60423ebc0c4ff55: !<reference> f5ff6255-49de-4ea3-92df-5a6dc91202c0
+    bf0212ee469e70b3: !<reference> dbded47b-691c-4e33-8bde-f529e7a8ba27
+    eef00837a2bcdae3: !<reference> 63c1afce-c97b-41bb-8a69-0e7609acc539
+    f58e060756a6f059: !<reference> c25f7230-3722-434b-a443-307e58908eec
+  ImporterName: GltfImporter
+  PrimaryAsset: !<reference> 0ca809c9-a6cb-4f67-ba97-511503131628
+  PackageType: LegacyPackage
+  LegacyPackagePolicy: CanBeUnpackedTransparent
+  ExtraData:
+    {}
+  AssetDataMap:
+    Scene: !<own> c8588015-481a-468c-997b-a3136fd10aa9
+  DependentFiles:
+    []
+  ImporterSettings: !<GltfImporterSettings>
+    UseLegacyImporter: false
+    WithMaterials: true
+    NamingConvention: ByCategorySanitizeV2
+    PersistentIdGenerationAlgorithm: DescriptorBased
+    AnimationCurveOptimization: true
+    CustomAnimationSamplingRate: 30.000000
+    ImportVertexColor: true
+    ImportTangents: true
+    ImportMorphTargetAnimation: true
+    ConvertMetersToCentimeters: true
+    RegenerateTangents: false
+  CompressionSettings: !<ComplexCompressionSettings>
+    Presets:
+      None Compression: !<SingleCompressionSettings>
+        CompressorName: None
+        CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+    ExtensionMappings:
+      mesh: None Compression
+    Overrides:
+      {}
+- !<SceneObject/07c80dc1-d182-4e4e-41a0-2166726e99b6>
+  PrefabRemaps:
+    []
+  Name: "Rocket Ship 01_Material #30_0"
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 0b22d7d7-e26a-4877-4c3e-bc98fe1af592
+- !<SceneObject/07e15d12-32a3-4142-47f2-177b0e178bf3>
+  PrefabRemaps:
+    []
+  Name: a3257239ce964d2b859895baa6deef71.fbx
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 90.000000, y: -0.000000, z: 0.000000}
+    Scale: {x: 0.010000, y: 0.010000, z: 0.010000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> bce70b6e-e688-46a5-77f7-5a4bd6019840
+  Components:
+    []
+- !<RenderMeshVisual/0b22d7d7-e26a-4877-4c3e-bc98fe1af592>
+  PrefabRemaps:
+    []
+  Name: "Rocket Ship 01_Material #30_0"
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> eb78bfe2-6b4b-4f86-9e15-b5d1ec99c2d7
+  Mesh: !<reference> ce9fec74-96bc-4076-aa77-54113ced28b4
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/11ffbe40-a9ac-457d-6747-ea8ab40ff690>
+  PrefabRemaps:
+    []
+  Name: "Rocket Ship 01_Material #28_0"
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> dbebd8d3-766a-4d50-4e41-7094707d4eff
+- !<SceneObject/1b1de2b4-a67b-4cb6-68e2-f7fbc58f746a>
+  PrefabRemaps:
+    []
+  Name: Sketchfab_Scene
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 25c654c0-877f-4e40-64bc-140c575b215d
+  Components:
+    []
+- !<SceneObject/25c654c0-877f-4e40-64bc-140c575b215d>
+  PrefabRemaps:
+    []
+  Name: Sketchfab_model
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: -90.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 07e15d12-32a3-4142-47f2-177b0e178bf3
+  Components:
+    []
+- !<SceneObject/2ba84216-3b43-4691-5137-491416ce053a>
+  PrefabRemaps:
+    []
+  Name: Rocket Ship 01
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: -90.000000, y: -0.000000, z: -45.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 3276eea8-4107-4b8a-76b5-e238d05403e3
+  Components:
+    []
+- !<SceneObject/3276eea8-4107-4b8a-76b5-e238d05403e3>
+  PrefabRemaps:
+    []
+  Name: Object_4
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 3.273577, z: 59.550732}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 11ffbe40-a9ac-457d-6747-ea8ab40ff690
+    - !<own> f5ff6255-49de-4ea3-6d20-a59236edfd3f
+    - !<own> 4e16946c-6e9c-4b7c-47c8-e6133f10f0e8
+    - !<own> 63c1afce-c97b-41bb-7596-f189f6533ac6
+    - !<own> 07c80dc1-d182-4e4e-41a0-2166726e99b6
+  Components:
+    []
+- !<SceneObject/3d597792-c9ba-4bff-5ea1-230a999210df>
+  PrefabRemaps:
+    []
+  Name: Scenes
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 1b1de2b4-a67b-4cb6-68e2-f7fbc58f746a
+  Components:
+    []
+- !<SceneObject/4e16946c-6e9c-4b7c-47c8-e6133f10f0e8>
+  PrefabRemaps:
+    []
+  Name: "Rocket Ship 01_Material #29_0"
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> c25f7230-3722-434b-5bbc-cf81a76f7113
+- !<RenderMeshVisual/58c6399b-fec2-457f-5a70-9e719c3a0c1d>
+  PrefabRemaps:
+    []
+  Name: "Rocket Ship 01_Material #27_0"
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 0a2380d3-3255-450d-a280-043b9b10ce33
+  Mesh: !<reference> 687b9d67-0443-4142-8b8e-09737b7af243
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/63c1afce-c97b-41bb-7596-f189f6533ac6>
+  PrefabRemaps:
+    []
+  Name: "Rocket Ship 01_Material #42_0"
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> dbded47b-691c-4e33-7421-0ad6185745d8
+- !<SceneObject/bce70b6e-e688-46a5-77f7-5a4bd6019840>
+  PrefabRemaps:
+    []
+  Name: RootNode
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 2ba84216-3b43-4691-5137-491416ce053a
+  Components:
+    []
+- !<RenderMeshVisual/c25f7230-3722-434b-5bbc-cf81a76f7113>
+  PrefabRemaps:
+    []
+  Name: "Rocket Ship 01_Material #29_0"
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 63388169-aa76-4435-98e6-51d2791585f0
+  Mesh: !<reference> 90b65685-ddc5-4b05-961f-08d05e022916
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<ObjectPrefabAssetData/c8588015-481a-468c-997b-a3136fd10aa9>
+  Prototype: !<ObjectOwner/6d31fb3d-d4e3-4a2e-975e-bc5718bb52fd>
+    PackagePath: ""
+    objects:
+      - !<own> f7ff9f39-d821-49b6-512f-47c72090e519
+- !<RenderMeshVisual/dbded47b-691c-4e33-7421-0ad6185745d8>
+  PrefabRemaps:
+    []
+  Name: "Rocket Ship 01_Material #42_0"
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> c04c7cc5-2aa9-4540-b8ae-f5c1b2cca2d4
+  Mesh: !<reference> 25fe53cf-9ed8-4367-8cb9-c77f80c588ef
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<RenderMeshVisual/dbebd8d3-766a-4d50-4e41-7094707d4eff>
+  PrefabRemaps:
+    []
+  Name: "Rocket Ship 01_Material #28_0"
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 4ff8074d-f5f9-40ff-bcea-824af0ba6e4c
+  Mesh: !<reference> 4568a3f2-092d-40cf-abe8-6bebf2cdf55b
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/f5ff6255-49de-4ea3-6d20-a59236edfd3f>
+  PrefabRemaps:
+    []
+  Name: "Rocket Ship 01_Material #27_0"
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 58c6399b-fec2-457f-5a70-9e719c3a0c1d
+- !<SceneObject/f7ff9f39-d821-49b6-512f-47c72090e519>
+  PrefabRemaps:
+    []
+  Name: rocket_ship_-_low_poly
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 100.000000, y: 100.000000, z: 100.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 3d597792-c9ba-4bff-5ea1-230a999210df
+  Components:
+    []
